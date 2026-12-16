@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#246068"/>
+      <stop offset="100%" stop-color="#e2b26e"/>
+    </linearGradient>
+    <filter id="paper" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="7" stdDeviation="6" flood-color="#1a120a" flood-opacity="0.32"/>
+    </filter>
+    <filter id="inset" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#0d1b1e" flood-opacity="0.45"/>
+    </filter>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="8" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="960" height="540" fill="url(#sky)"/>
+  
+      <circle cx="770" cy="110" r="48" fill="#f9dfa8" filter="url(#paper)"/>
+      <path d="M0,370 Q260,315 540,350 Q780,310 960,360 L960,540 L0,540 Z" fill="#e2c598" filter="url(#paper)"/>
+      <rect x="70" y="210" width="160" height="190" fill="#d4a66a" filter="url(#paper)"/>
+      <rect x="255" y="245" width="145" height="155" fill="#c78d52" filter="url(#paper)"/>
+      <rect x="595" y="220" width="170" height="180" fill="#d4a66a" filter="url(#paper)"/>
+      <rect x="790" y="255" width="120" height="145" fill="#b56b3f" filter="url(#paper)"/>
+      <path d="M105,400 L105,310 Q150,275 195,310 L195,400 Z" fill="#1d5b63"/>
+      <path d="M640,400 L640,315 Q680,280 720,315 L720,400 Z" fill="#1d5b63"/>
+      <ellipse cx="480" cy="445" rx="180" ry="38" fill="#c99d62" filter="url(#paper)"/>
+    
+</svg>

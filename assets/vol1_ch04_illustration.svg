@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#18474f"/>
+      <stop offset="100%" stop-color="#c98544"/>
+    </linearGradient>
+    <filter id="paper" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="7" stdDeviation="6" flood-color="#1a120a" flood-opacity="0.32"/>
+    </filter>
+    <filter id="inset" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#0d1b1e" flood-opacity="0.45"/>
+    </filter>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="8" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="960" height="540" fill="url(#sky)"/>
+  
+      <rect x="0" y="340" width="960" height="200" fill="#e2c8a2" filter="url(#paper)"/>
+      <path d="M60,540 L60,70 Q240,20 420,70 L420,350 L60,350 Z" fill="#d7b485" filter="url(#paper)"/>
+      <path d="M540,540 L540,70 Q720,20 900,70 L900,350 L540,350 Z" fill="#cfa776" filter="url(#paper)"/>
+      <rect x="425" y="110" width="110" height="240" rx="16" fill="#c77d3b" filter="url(#paper)"/>
+      <rect x="405" y="340" width="150" height="40" rx="6" fill="#9c5630" filter="url(#paper)"/>
+      <circle cx="480" cy="88" r="26" fill="#d4924c" filter="url(#paper)"/>
+      <path d="M476,155 L522,195 L512,208 L468,166 Z" fill="#5e3a24" filter="url(#paper)"/>
+      <path d="M510,175 Q540,185 524,218 L498,200 Z" fill="#8ea8ad" filter="url(#paper)"/>
+      <polygon points="150,410 215,380 245,420 170,435" fill="#c78a52" filter="url(#paper)"/>
+      <polygon points="270,435 330,405 360,445 295,455" fill="#b87642" filter="url(#paper)"/>
+      <polygon points="620,420 695,395 730,435 645,445" fill="#c78a52" filter="url(#paper)"/>
+      <polygon points="750,445 820,415 845,455 775,465" fill="#a86438" filter="url(#paper)"/>
+    
+</svg>

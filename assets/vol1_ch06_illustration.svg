@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0f353d"/>
+      <stop offset="100%" stop-color="#e37e33"/>
+    </linearGradient>
+    <filter id="paper" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="7" stdDeviation="6" flood-color="#1a120a" flood-opacity="0.32"/>
+    </filter>
+    <filter id="inset" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#0d1b1e" flood-opacity="0.45"/>
+    </filter>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="8" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="960" height="540" fill="url(#sky)"/>
+  
+      <circle cx="180" cy="90" r="3" fill="#f9dfa8"/><circle cx="310" cy="60" r="2.5" fill="#f9dfa8"/>
+      <circle cx="650" cy="70" r="3" fill="#f9dfa8"/><circle cx="790" cy="110" r="2.5" fill="#f9dfa8"/>
+      <path d="M0,540 Q140,210 260,310 Q320,140 420,280 Q480,100 540,280 Q640,140 700,310 Q820,210 960,540 Z" fill="#c4492d" filter="url(#paper)"/>
+      <path d="M60,540 Q180,260 290,340 Q360,190 440,310 Q480,170 520,310 Q600,190 670,340 Q780,260 900,540 Z" fill="#e37e33" filter="url(#paper)"/>
+      <path d="M140,540 Q240,320 330,380 Q410,270 480,350 Q550,270 630,380 Q720,320 820,540 Z" fill="#f2b24c" filter="url(#paper)"/>
+      <ellipse cx="480" cy="450" rx="220" ry="95" fill="#2c7a4b" filter="url(#paper)"/>
+      <ellipse cx="480" cy="465" rx="165" ry="62" fill="#429b63" filter="url(#paper)"/>
+      <ellipse cx="480" cy="472" rx="85" ry="26" fill="#4fb3bf" filter="url(#paper)"/>
+      <circle cx="360" cy="430" r="10" fill="#f9dfa8"/><circle cx="595" cy="435" r="11" fill="#f9dfa8"/>
+      <circle cx="410" cy="455" r="8" fill="#f5a97f"/><circle cx="545" cy="452" r="9" fill="#f5a97f"/>
+    
+</svg>

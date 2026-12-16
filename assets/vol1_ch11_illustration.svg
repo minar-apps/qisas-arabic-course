@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2a545e"/>
+      <stop offset="100%" stop-color="#d98245"/>
+    </linearGradient>
+    <filter id="paper" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="7" stdDeviation="6" flood-color="#1a120a" flood-opacity="0.32"/>
+    </filter>
+    <filter id="inset" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#0d1b1e" flood-opacity="0.45"/>
+    </filter>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="8" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="960" height="540" fill="url(#sky)"/>
+  
+      <circle cx="480" cy="255" r="64" fill="#f7c873" filter="url(#glow)"/>
+      <path d="M0,330 Q240,260 480,310 Q720,255 960,325 L960,540 L0,540 Z" fill="#c77d3b" filter="url(#paper)"/>
+      <path d="M0,400 Q260,350 480,385 Q720,340 960,395 L960,540 L0,540 Z" fill="#b55d3b" filter="url(#paper)"/>
+      <path d="M430,540 Q465,435 480,350 Q495,435 545,540 Z" fill="#f2ddc0" filter="url(#paper)"/>
+      <path d="M0,0 L260,0 L260,540 L0,540 Z" fill="#1d4e56" filter="url(#paper)"/>
+      <path d="M700,0 L960,0 L960,540 L700,540 Z" fill="#1d4e56" filter="url(#paper)"/>
+      <path d="M220,0 Q480,130 740,0 Z" fill="#163c42" filter="url(#paper)"/>
+    
+</svg>

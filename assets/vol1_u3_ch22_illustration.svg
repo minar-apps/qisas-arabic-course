@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#132338"/>
+      <stop offset="100%" stop-color="#2a4766"/>
+    </linearGradient>
+    <filter id="paper" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#140d07" flood-opacity="0.28"/>
+    </filter>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="8" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="960" height="540" fill="url(#sky)"/>
+  <circle cx="534" cy="154" r="52" fill="#f6dca4" opacity="0.25" filter="url(#glow)"/>
+  <circle cx="534" cy="154" r="34" fill="#f6dca4" opacity="0.92"/>
+  <g filter="url(#paper)" opacity="0.9">
+    <path d="M70,115 Q110,80 165,100 Q205,78 245,112 L70,115 Z" fill="#fff7e8" opacity="0.24"/>
+    <path d="M700,130 Q745,95 795,115 Q835,92 880,128 L700,130 Z" fill="#fff7e8" opacity="0.22"/>
+  </g>
+  <path d="M0,364 Q240,299 480,349 T960,329 L960,540 L0,540 Z" fill="#1b4d5c" filter="url(#paper)"/>
+  <g filter="url(#paper)">
+          <path d="M270,315 Q480,355 690,315 L645,385 Q480,405 315,385 Z" fill="#7c4a2a"/>
+          <rect x="345" y="268" width="270" height="52" rx="6" fill="#9e6238"/>
+          <polygon points="335,268 480,235 625,268" fill="#633a1f"/>
+          <circle cx="405" cy="294" r="10" fill="#f6dca4"/><circle cx="480" cy="294" r="10" fill="#f6dca4"/><circle cx="555" cy="294" r="10" fill="#f6dca4"/>
+          <path d="M0,385 Q120,345 240,385 T480,385 T720,385 T960,385 L960,540 L0,540 Z" fill="#1b5463"/>
+          <path d="M0,425 Q140,390 280,425 T560,425 T840,425 T960,425 L960,540 L0,540 Z" fill="#123c47"/>
+        </g>
+  <path d="M0,434 Q220,389 490,444 T960,414 L960,540 L0,540 Z" fill="#163d4a" filter="url(#paper)"/>
+  <path d="M0,463 Q300,428 620,481 T960,448 L960,540 L0,540 Z" fill="#265c6b" filter="url(#paper)"/>
+</svg>

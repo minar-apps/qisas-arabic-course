@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1a535c"/>
+      <stop offset="100%" stop-color="#e6b467"/>
+    </linearGradient>
+    <filter id="paper" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="7" stdDeviation="6" flood-color="#1a120a" flood-opacity="0.32"/>
+    </filter>
+    <filter id="inset" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#0d1b1e" flood-opacity="0.45"/>
+    </filter>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="8" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="960" height="540" fill="url(#sky)"/>
+  
+      <circle cx="480" cy="230" r="140" fill="#ffe29c" opacity="0.35" filter="url(#glow)"/>
+      <path d="M0,315 L170,210 L350,295 L610,295 L790,205 L960,305 L960,540 L0,540 Z" fill="#c2783e" filter="url(#paper)"/>
+      <path d="M0,415 Q480,365 960,415 L960,540 L0,540 Z" fill="#e5c89b" filter="url(#paper)"/>
+      <polygon points="370,220 480,185 590,220 590,410 480,435 370,410" fill="#2b2723" filter="url(#paper)"/>
+      <polygon points="480,185 590,220 590,410 480,435" fill="#1e1b18"/>
+      <polygon points="370,262 480,235 590,262 590,278 480,251 370,278" fill="#e2b453"/>
+    
+</svg>

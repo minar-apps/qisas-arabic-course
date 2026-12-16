@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#173f47"/>
+      <stop offset="100%" stop-color="#e8a848"/>
+    </linearGradient>
+    <filter id="paper" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="7" stdDeviation="6" flood-color="#1a120a" flood-opacity="0.32"/>
+    </filter>
+    <filter id="inset" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#0d1b1e" flood-opacity="0.45"/>
+    </filter>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="8" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="960" height="540" fill="url(#sky)"/>
+  
+      <polygon points="480,0 320,390 640,390" fill="#ffe7ad" opacity="0.22"/>
+      <path d="M0,320 L210,205 L430,305 L680,190 L960,300 L960,540 L0,540 Z" fill="#a85c36" filter="url(#paper)"/>
+      <path d="M0,405 Q290,335 550,395 Q770,345 960,395 L960,540 L0,540 Z" fill="#cfa065" filter="url(#paper)"/>
+      <ellipse cx="485" cy="365" rx="54" ry="34" fill="#fbf6ec" filter="url(#paper)"/>
+      <circle cx="435" cy="350" r="20" fill="#f3ead8" filter="url(#paper)"/>
+      <path d="M432,332 Q410,322 418,348" fill="none" stroke="#c77d2b" stroke-width="6" stroke-linecap="round"/>
+      <rect x="455" y="392" width="10" height="32" rx="4" fill="#d4b892"/>
+      <rect x="505" y="392" width="10" height="32" rx="4" fill="#d4b892"/>
+    
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1b3556"/>
+      <stop offset="100%" stop-color="#e09f5a"/>
+    </linearGradient>
+    <filter id="paper" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#140d07" flood-opacity="0.28"/>
+    </filter>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="8" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="960" height="540" fill="url(#sky)"/>
+  <circle cx="753" cy="168" r="52" fill="#ffe9b5" opacity="0.25" filter="url(#glow)"/>
+  <circle cx="753" cy="168" r="34" fill="#ffe9b5" opacity="0.92"/>
+  <g filter="url(#paper)" opacity="0.9">
+    <path d="M70,115 Q110,80 165,100 Q205,78 245,112 L70,115 Z" fill="#fff7e8" opacity="0.24"/>
+    <path d="M700,130 Q745,95 795,115 Q835,92 880,128 L700,130 Z" fill="#fff7e8" opacity="0.22"/>
+  </g>
+  <path d="M0,373 Q240,308 480,358 T960,338 L960,540 L0,540 Z" fill="#8d5b3e" filter="url(#paper)"/>
+  <g filter="url(#paper)"><rect x="270" y="220" width="420" height="170" rx="6" fill="#d9b482"/><path d="M310,390 L310,285 Q350,235 390,285 L390,390 Z" fill="#19535c"/><path d="M440,390 L440,275 Q480,220 520,275 L520,390 Z" fill="#123c43"/><path d="M570,390 L570,285 Q610,235 650,285 L650,390 Z" fill="#19535c"/><polygon points="260,220 480,175 700,220" fill="#c77d2b"/></g>
+  <path d="M0,431 Q220,386 490,441 T960,411 L960,540 L0,540 Z" fill="#b57445" filter="url(#paper)"/>
+  <path d="M0,467 Q300,432 620,485 T960,452 L960,540 L0,540 Z" fill="#d9a773" filter="url(#paper)"/>
+</svg>
